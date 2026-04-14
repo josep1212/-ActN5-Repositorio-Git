@@ -1,0 +1,122 @@
+body {
+    background-color: #0f0f0f;
+    color: #cccccc;
+    font-family: Arial, sans-serif;
+}
+
+.header, .box, .footer {
+    background-color: #161616;
+    border-radius: 10px;
+    border-top: 4px solid #3a3a3a;
+}
+
+.header h1 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.subtitulo {
+    color: #666666;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border-left: 3px solid #333333;
+    padding-left: 8px;
+}
+
+.foto-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: #1c1c1c;
+    border: 3px solid #2e2e2e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #555555;
+}
+
+h4 {
+    color: #ffffff;
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #2a2a2a;
+    padding-bottom: 10px;
+}
+
+.hab-nombre {
+    font-size: 0.83rem;
+    color: #aaaaaa;
+    margin-bottom: 4px;
+}
+
+.dots {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 2px solid #2e2e2e;
+    background: transparent;
+}
+
+.dot.on {
+    background-color: #4a4a4a;
+    border-color: #5a5a5a;
+}
+
+.anio {
+    color: #555555;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cargo {
+    color: #dddddd;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.desc {
+    color: #777777;
+    font-size: 0.82rem;
+    border-left: 2px solid #2a2a2a;
+    padding-left: 8px;
+}
+
+ul.cert-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul.cert-list li {
+    color: #aaaaaa;
+    font-size: 0.84rem;
+    padding: 6px 0 6px 12px;
+    border-bottom: 1px solid #1e1e1e;
+    position: relative;
+}
+
+ul.cert-list li::before {
+    content: '-';
+    position: absolute;
+    left: 0;
+    color: #444444;
+}
+
+.footer {
+    font-size: 0.78rem;
+    color: #555555;
+    letter-spacing: 1px;
+}
